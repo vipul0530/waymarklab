@@ -89,8 +89,8 @@ function ctaBlock(){
   return `
 <section class="cta" id="start">
   <div class="wrap">
-    <h2>Before you hire another person to do it, talk to us.</h2>
-    <p>Twenty minutes on a call. You will know what we would automate first, what it would cost and how long it would take.</p>
+    <h2>Tell us what the software needs to do.</h2>
+    <p>Twenty minutes on a call. You will know what we would build first, what it would cost and how long it would take.</p>
     <div class="actions">
       <a class="btn" href="contact.html">Book a free Process Review ${ARROW}</a>
       <a class="arrowlink" href="work.html">See example software ${ARROW}</a>
@@ -105,7 +105,7 @@ function footer(){
   <div class="wrap">
     <div>
       <span class="mark">${GLYPH}<b>Waymark Lab</b></span>
-      <p class="blurb">Automate the manual work before you hire for it.</p>
+      <p class="blurb">Custom software, built around how you actually work.</p>
       <p class="blurb">Based in Orange County, California. Serving companies across Southern California.</p>
     </div>
     <div>
